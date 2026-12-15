@@ -4,4 +4,4 @@ What I learn each day of the course: one note a day, in notes/.
 
 ## Contributors
 
-- TomBar2
+- gilizad
